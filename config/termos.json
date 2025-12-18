@@ -1,0 +1,14 @@
+{
+  "condicoes": [
+    "hipertensao", "has", "h.a.s", "pressao alta", 
+    "pico hipertensivo", "pa elevada", "doenca hipertensiva",
+    "nivel tensional", "cardiopatia hipertensiva"
+  ],
+  "medicamentos": [
+    "losartana", "hidroclorotiazida", "atenolol", 
+    "enalapril", "captopril", "anlodipino"
+  ],
+  "configuracao": {
+    "limite_similaridade_fuzzy": 85
+  }
+}

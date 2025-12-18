@@ -1,0 +1,11 @@
+pandas
+sqlalchemy
+psycopg2-binary
+python-dotenv
+pyyaml
+spacy
+rapidfuzz
+langchain-google-genai
+langchain
+unidecode
+google-generativeai

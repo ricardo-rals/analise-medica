@@ -1,0 +1,9 @@
+database:
+  tabela_alvo: "prontuarios"
+  coluna_id: "id"
+  coluna_texto: "anotacao_medica"
+  limite_leitura: 999999
+
+analise:
+  modelo_spacy: "pt_core_news_sm"
+  modelo_llm: "gemini-2.5-flash"
